@@ -1,0 +1,27 @@
+
+1. İtki Sistemi (Motor ve Pervane)
+
+• 2 Adet Mikro Fırçasız (Brushless) veya Çekirdeksiz (Coreless) Motor: Tasarladığımız yuvalara (çap ~10 mm) sığması için 8520 (8.5x20 mm) çekirdeksiz motor veya 1103 / 1104 mikro fırçasız drone motoru tercih etmelisiniz.
+• 2 Adet Küçük Pervane (Propeller): Motorların arka egzoz yuvasına veya gövde içine sığacak 2 inç veya 2.5 inç (yaklaşık 5-6 cm) boyutunda pervaneler. (Tork dengesi için biri saat yönünde CW, diğeri saat yönünün tersine CCW dönmelidir).
+• 2 Adet Mikro ESC (Hız Kontrolcü): Eğer fırçasız motor kullanacaksanız her motor için 5A veya 10A BLHeli mikro ESC gerekir. (Çekirdeksiz motor kullanırsanız ESC'ye gerek kalmaz, doğrudan kontrol kartına bağlanır).
+
+2. Kontrol ve Beyin (Hayalet Uçağı Havada Tutan Sistem)
+
+• Uçuş Kontrolcüsü (Flight Controller - FC) veya Mikro Alıcı: Hayalet uçaklar kuyruksuz olduğu için havada dengede kalmak adına jiroskoplu (stabilizasyonlu) bir karta ihtiyaç duyar. Matek F411-WTE gibi küçük bir uçuş kontrolcüsü veya dahili jiroskoplu (AS3X / Gyro) bir mikro RC alıcı işinizi görür.
+• Kumanda ve Alıcı (Transmitter & Receiver): Elinizde yoksa standart 4 veya 6 kanallı bir RC kumanda (örneğin FlySky FS-i6X veya RadioMaster Pocket) ve uçağın içine sığacak mikro alıcı (RX).
+
+3. Hareketli Kanatçıklar (Yönlendirme)
+
+• 2 Adet Mikro Servo Motor: Kanatların arkasındaki hareketli parçaları (elevon) aşağı-yukarı oynatmak için 2.5g veya 3.7g mikro servo (örneğin SG90'ın daha küçüğü olan dijital mikro servolar).
+• Kontrol Telleri ve Yeke (Control Horns): Servoların hareketini kanatçıklara iletmek için ince çelik tel (pushrod) ve plastik bağlantı parçaları.
+
+4. Güç Kaynağı (Batarya)
+
+• LiPo Batarya: Ağırlığı düşük tutmak için 1S (3.7V) 500mAh - 800mAh veya fırçasız motor kullanacaksanız 2S (7.4V) 450mAh - 650mAh yüksek deşarjlı (en az 35C-50C) LiPo pil.
+• LiPo Şarj Aleti: Seçtiğiniz pile uygun basit bir USB veya balanslı şarj cihazı.
+
+5. Gövde ve Montaj Malzemeleri (3D Baskı İçin)
+
+• LW-PLA (Hafif PLA) Filament: Standart PLA filament uçak yapmak için biraz ağır kalabilir. Mümkünse 3D baskıda köpürerek hafifleyen LW-PLA kullanmanız uçağın çok daha kolay süzülmesini sağlar.
+• 4 Adet Küçük Neodyum Mıknatıs (Örn: 3x1 mm): Üst kapağın uçuş sırasında açılmaması ve kolayca kapatılabilmesi için.
+• CA Yapıştırıcı (Japon Yapıştırıcısı) ve Aktivatör: Parçaları birleştirmek ve servoları sabitlemek için
